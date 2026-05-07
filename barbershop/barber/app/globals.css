@@ -1,0 +1,60 @@
+@import "tailwindcss";
+:root {
+  --color-bg: #fbf8f4;
+  --color-ink: #1a1410;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.accent-underline {
+  position: relative;
+  display: inline-block;
+}
+.accent-underline::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -0.5rem;
+  width: 60%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #c69f6e, transparent);
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(139, 94, 52, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 94, 52, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+
+.card-shadow {
+  box-shadow:
+    0 1px 2px rgba(26, 20, 16, 0.04),
+    0 8px 24px -12px rgba(26, 20, 16, 0.08);
+}
+
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-up {
+  animation: fade-up 0.8s ease-out backwards;
+}

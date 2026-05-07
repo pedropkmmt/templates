@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Italiana", "Cormorant Garamond", serif;
+  --font-sans: "Jost", "Inter", system-ui, sans-serif;
+}
+
+html,
+body {
+  background: white;
+  color: #1c1917;
+  -webkit-font-smoothing: antialiased;
+}
